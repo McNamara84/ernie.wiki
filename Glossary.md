@@ -12,3 +12,21 @@ Is an institution or person responsible for collecting, managing, distributing, 
 
 ### Devs
 Developers
+
+### UI = User Interface
+IS everything you can see and interact with on screen: buttons, text fields, icons, menus. 
+
+### Breadcrumb 
+NAvigation path showing where you are (Home> Resources> Dataset #9668)
+
+### Tooltip
+Small info text that appears on hover. 
+
+### UI consistency 
+All similar elements look and behave the same way 
+
+### CSS 
+Cascading Style Sheets. Code that controls visual appearance, describes how elements should be rendered on screen. 
+
+### API 
+Application programming interface. Connection between frontend and backend
